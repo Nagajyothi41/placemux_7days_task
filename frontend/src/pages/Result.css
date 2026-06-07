@@ -1,0 +1,190 @@
+.result-container{
+  min-height:100vh;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  background:linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed
+  );
+
+  padding:20px;
+}
+
+.result-card{
+
+  width:500px;
+
+  background:white;
+
+  border-radius:25px;
+
+  padding:40px;
+
+  text-align:center;
+
+  box-shadow:
+  0 15px 40px rgba(0,0,0,.2);
+}
+
+.result-icon{
+  font-size:70px;
+}
+
+.result-card h1{
+  color:#1e293b;
+  margin-top:10px;
+}
+
+.result-subtitle{
+  color:#64748b;
+  margin-bottom:25px;
+}
+
+.score-circle{
+
+  width:160px;
+  height:160px;
+
+  margin:auto;
+
+  border-radius:50%;
+
+  display:flex;
+  justify-content:center;
+  align-items:center;
+
+  font-size:36px;
+  font-weight:bold;
+
+  color:white;
+
+  background:
+  linear-gradient(
+    135deg,
+    #22c55e,
+    #16a34a
+  );
+
+  margin-bottom:20px;
+}
+
+.performance-badge{
+
+  display:inline-block;
+
+  color:white;
+
+  padding:10px 25px;
+
+  border-radius:30px;
+
+  font-weight:bold;
+
+  margin-bottom:25px;
+}
+
+.stats{
+
+  display:flex;
+
+  justify-content:space-between;
+
+  gap:20px;
+
+  margin:25px 0;
+}
+
+.stat-box{
+
+  flex:1;
+
+  background:#f8fafc;
+
+  padding:20px;
+
+  border-radius:15px;
+}
+
+.stat-box h3{
+
+  font-size:28px;
+
+  color:#2563eb;
+}
+
+.progress-wrapper{
+
+  width:100%;
+
+  height:18px;
+
+  background:#e5e7eb;
+
+  border-radius:20px;
+
+  overflow:hidden;
+
+  margin:25px 0;
+}
+
+.progress-bar{
+
+  height:100%;
+
+  background:
+  linear-gradient(
+    90deg,
+    #22c55e,
+    #16a34a
+  );
+}
+
+.jobs-btn,
+.dashboard-btn{
+
+  width:100%;
+
+  padding:14px;
+
+  border:none;
+
+  border-radius:12px;
+
+  color:white;
+
+  font-size:16px;
+
+  cursor:pointer;
+
+  margin-top:15px;
+}
+
+.jobs-btn{
+  background:#2563eb;
+}
+
+.dashboard-btn{
+  background:#16a34a;
+}
+
+.jobs-btn:hover,
+.dashboard-btn:hover{
+  opacity:.9;
+}
+
+@media(max-width:600px){
+
+  .result-card{
+    width:95%;
+    padding:25px;
+  }
+
+  .stats{
+    flex-direction:column;
+  }
+
+}
